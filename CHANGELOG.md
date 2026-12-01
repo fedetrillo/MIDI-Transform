@@ -1,10 +1,15 @@
 # Changelog
 
+## 1.2.0 — 2026-11-30
+
+- **Solid colours:** the accent colour is now one flat colour, without gradients.
+- When LUNA closes the window or quits, the Add On now closes its connection to LUNA and stops, instead of staying behind.
+- **Memory:** closing the window now unloads the Add On, so LUNA gets its memory back; it opens fresh next time.
+- The guide's buttons no longer spill out of their box in some languages.
+
 ## 1.1.2 — 2026-11-26
 
 - **Fixed on Windows:** LUNA on Windows sizes the page to the window's outer size, title bar and frame included, so the bottom 39 px and the right 16 px were hidden. The page now leaves that space out on Windows, so everything at the bottom and right edges shows in full.
-  the part you can see, so the controls at the bottom were hidden. The page now fits itself to
-  the window size LUNA reports; nothing changes where the two match.
 - **Report copy:** Alt-click on the version now always says in the status bar that the report was copied. Where the system clipboard is blocked (seen on some Windows set-ups) it uses a fallback, and if that fails too it shows the report selected so you can copy it by hand.
 
 ## 1.1.1 — 2026-11-25

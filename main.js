@@ -7,7 +7,7 @@
 (() => {
   const $ = (id) => document.getElementById(id);
   const T = window.MidiTransform;
-  const VERSION = '1.1.2';
+  const VERSION = '1.2.0';
   const KEY = 'com.fedetrillo.miditransform.';
   const store = {
     get: (k) => { try { return JSON.parse(localStorage.getItem(KEY + k)); } catch { return null; } },

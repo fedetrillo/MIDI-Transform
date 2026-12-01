@@ -1,10 +1,13 @@
 {
   "name": "miditransform",
   "private": true,
-  "version": "1.1.2",
+  "version": "1.2.0",
   "type": "module",
   "description": "MIDI Transform, a LUNA Add On by Fede Trillo",
-  "scripts": { "serve": "ua-builder serve", "pack": "ua-builder pack" },
+  "scripts": {
+    "serve": "ua-builder serve",
+    "pack": "ua-builder pack"
+  },
   "author": "Fede Trillo <fedetrillo@gmail.com>",
   "license": "SEE LICENSE IN LICENSE"
 }

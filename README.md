@@ -4,8 +4,7 @@ Fix and shape the MIDI notes you select in LUNA, with a before and after preview
 groove, humanize, strum, velocity, length, pitch, chop and time tools in one window.
 
 <p>
-  <img src="docs/screenshot-dark.png" alt="MIDI Transform, dark theme" width="460">
-  <img src="docs/screenshot-grey.png" alt="MIDI Transform, grey theme" width="460">
+  <img src="docs/screenshot.png" alt="MIDI Transform" width="900">
 </p>
 
 ## Features

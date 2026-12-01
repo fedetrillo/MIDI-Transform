@@ -1,21 +1,30 @@
 {
-    "package_name": "MIDI Transform",
-    "id": "com.fedetrillo.miditransform",
-    "title": "MIDI Transform",
-    "name": "MIDI Transform",
-    "version": "1.1.2",
-    "manufacturer": "Fede Trillo",
-    "contact": "fedetrillo@gmail.com",
-    "description": ["Quantize, groove, humanize, strum, velocity, length, pitch, chop and time tools for the MIDI notes you select in LUNA, with a before and after preview."],
-    "categories": ["MIDI", "Workflow"],
-    "icon": "icon.png",
-    "sdk_version": "3.1.2",
-    "min_luna_version": "3.1.2",
-    "engines": ["luna"],
-    "html": "index.html",
-    "target": "window",
-    "floating": true,
-    "show_with_session": true,
-    "width": 1000,
-    "height": 640
+  "package_name": "MIDI Transform",
+  "id": "com.fedetrillo.miditransform",
+  "title": "MIDI Transform",
+  "name": "MIDI Transform",
+  "version": "1.2.0",
+  "manufacturer": "Fede Trillo",
+  "contact": "fedetrillo@gmail.com",
+  "description": [
+    "Quantize, groove, humanize, strum, velocity, length, pitch, chop and time tools for the MIDI notes you select in LUNA, with a before and after preview.",
+    " Two skins: a LUNA-style look or the original."
+  ],
+  "categories": [
+    "MIDI",
+    "Workflow"
+  ],
+  "icon": "icon.png",
+  "sdk_version": "3.1.2",
+  "min_luna_version": "3.1.2",
+  "engines": [
+    "luna"
+  ],
+  "html": "index.html",
+  "target": "window",
+  "floating": true,
+  "show_with_session": true,
+  "width": 1000,
+  "height": 640,
+  "unload_on_close": true
 }
