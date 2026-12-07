@@ -88,6 +88,11 @@
   function velocity(notes, o) {
     if (!notes.length) return [];
     if (o.mode === 'fixed') return notes.map((n) => ({ ...n, velocity: clamp(Math.round(o.value ?? 100), 1, 127) }));
+    if (o.mode === 'limit') {
+      // Velocity limiter: notes outside the range go to the nearest limit, the rest stay as they are.
+      const lo = clamp(Math.round(Math.min(o.min ?? 1, o.max ?? 127)), 1, 127), hi = clamp(Math.round(Math.max(o.min ?? 1, o.max ?? 127)), 1, 127);
+      return notes.map((n) => ({ ...n, velocity: clamp(n.velocity, lo, hi) }));
+    }
     if (o.mode === 'ramp') {
       const a = Math.min(...notes.map((n) => n.start)), b = Math.max(...notes.map((n) => n.start));
       const curve = o.curve ?? 0;   // -100 slow start .. 100 fast start
