@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 1.3.0 — 2026-12-07
 
 - **Velocity:** new Limit mode with a minimum and a maximum (1–127). Velocities below the minimum
   go up to it and those above the maximum come down to it; the rest stay as they are. Leave
