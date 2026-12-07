@@ -25,7 +25,8 @@ groove, humanize, strum, velocity, length, pitch, chop and time tools in one win
 - **Strum:** the notes of each chord start one after another, like a strummed guitar: low to
   high, high to low or alternating, with the spread in milliseconds, a curve and a velocity fade.
 - **Velocity:** squeeze or spread the dynamics around their average and add an offset, set a
-  fixed value, or draw a crescendo or decrescendo with a curve.
+  fixed value, draw a crescendo or decrescendo with a curve, or limit the velocities to a
+  minimum and/or maximum (notes outside the range move to the nearest limit).
 - **Length:** legato (each note lasts until the next one starts, with an optional gap), a fixed
   length, or a percentage.
 - **Pitch:** transpose by semitones and octaves; force the notes to a scale (major, minor,
